@@ -1,0 +1,21 @@
+﻿1CV8LOG(ver 2.0)
+33657995-fe9c-450f-9d88-e8072be4ad1d
+
+{1,071523a4-516f-4fce-ba4b-0d11ab7a1893,"",1},
+{2,"MocTex",1},
+{3,"Designer",1},
+{4,"_$Session$_.Authentication",1},
+{13,1,1},
+{4,"_$Session$_.Start",2},
+{4,"_$InfoBase$_.ConfigUpdate",3},
+{4,"_$InfoBase$_.DBConfigUpdateStart",4},
+{4,"_$InfoBase$_.PredefinedDataUpdate",5},
+{5,538755bf-227c-40ee-a18b-fe9a425d90ec,"",1},
+{5,ab1122df-133a-4c85-b4f1-860f3739e2f0,"",2},
+{5,36a8c907-8600-4ed1-b20b-d2f609a1e2b9,"",3},
+{5,1fcfe0dd-ecae-47d5-b071-2de7bc5bf3ff,"",4},
+{5,8d701c8d-f4e3-4899-a299-34b5b13c24f7,"",5},
+{4,"_$InfoBase$_.DBConfigUpdate",6},
+{3,"1CV8C",2},
+{3,"BackgroundJob",3},
+{4,"_$Session$_.Finish",7}
