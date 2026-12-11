@@ -1,0 +1,677 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.11">
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<ChildItems>
+		<Pages name="Группа1" id="1">
+			<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="2"/>
+			<ChildItems>
+				<Page name="Моидокументы" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Мои документы</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Моидокументы</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="МоидокументыРасширеннаяПодсказка" id="4"/>
+					<ChildItems>
+						<InputField name="ТекущийСотрудник" id="7">
+							<DataPath>ТекущийСотрудник</DataPath>
+							<ContextMenu name="ТекущийСотрудникКонтекстноеМеню" id="8"/>
+							<ExtendedTooltip name="ТекущийСотрудникРасширеннаяПодсказка" id="9"/>
+							<Events>
+								<Event name="OnChange">ТекущийСотрудникПриИзменении</Event>
+							</Events>
+						</InputField>
+						<Table name="ТаблицаДокументов" id="10">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<DataPath>ТаблицаДокументов</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ТаблицаДокументовКонтекстноеМеню" id="11"/>
+							<AutoCommandBar name="ТаблицаДокументовКоманднаяПанель" id="12"/>
+							<ExtendedTooltip name="ТаблицаДокументовРасширеннаяПодсказка" id="13"/>
+							<SearchStringAddition name="ТаблицаДокументовСтрокаПоиска" id="14">
+								<AdditionSource>
+									<Item>ТаблицаДокументов</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ТаблицаДокументовСтрокаПоискаКонтекстноеМеню" id="15"/>
+								<ExtendedTooltip name="ТаблицаДокументовСтрокаПоискаРасширеннаяПодсказка" id="16"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ТаблицаДокументовСостояниеПросмотра" id="17">
+								<AdditionSource>
+									<Item>ТаблицаДокументов</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ТаблицаДокументовСостояниеПросмотраКонтекстноеМеню" id="18"/>
+								<ExtendedTooltip name="ТаблицаДокументовСостояниеПросмотраРасширеннаяПодсказка" id="19"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ТаблицаДокументовУправлениеПоиском" id="20">
+								<AdditionSource>
+									<Item>ТаблицаДокументов</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ТаблицаДокументовУправлениеПоискомКонтекстноеМеню" id="21"/>
+								<ExtendedTooltip name="ТаблицаДокументовУправлениеПоискомРасширеннаяПодсказка" id="22"/>
+							</SearchControlAddition>
+							<Events>
+								<Event name="OnActivateRow">ТаблицаДокументовПриАктивизацииСтроки</Event>
+							</Events>
+							<ChildItems>
+								<InputField name="ТаблицаДокументовВерсия" id="23">
+									<DataPath>ТаблицаДокументов.Версия</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТаблицаДокументовВерсияКонтекстноеМеню" id="24"/>
+									<ExtendedTooltip name="ТаблицаДокументовВерсияРасширеннаяПодсказка" id="25"/>
+								</InputField>
+								<InputField name="ТаблицаДокументовДокумент" id="26">
+									<DataPath>ТаблицаДокументов.Документ</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТаблицаДокументовДокументКонтекстноеМеню" id="27"/>
+									<ExtendedTooltip name="ТаблицаДокументовДокументРасширеннаяПодсказка" id="28"/>
+								</InputField>
+								<InputField name="ТаблицаДокументовНомерВерсии" id="29">
+									<DataPath>ТаблицаДокументов.НомерВерсии</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТаблицаДокументовНомерВерсииКонтекстноеМеню" id="30"/>
+									<ExtendedTooltip name="ТаблицаДокументовНомерВерсииРасширеннаяПодсказка" id="31"/>
+									<Events>
+										<Event name="OnChange">ТекущийСотрудникПриИзменении</Event>
+									</Events>
+								</InputField>
+								<InputField name="ТаблицаДокументовСрок" id="32">
+									<DataPath>ТаблицаДокументов.Срок</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТаблицаДокументовСрокКонтекстноеМеню" id="33"/>
+									<ExtendedTooltip name="ТаблицаДокументовСрокРасширеннаяПодсказка" id="34"/>
+								</InputField>
+								<InputField name="ТаблицаДокументовСтатус" id="35">
+									<DataPath>ТаблицаДокументов.Статус</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТаблицаДокументовСтатусКонтекстноеМеню" id="36"/>
+									<ExtendedTooltip name="ТаблицаДокументовСтатусРасширеннаяПодсказка" id="37"/>
+								</InputField>
+								<InputField name="ТаблицаДокументовДатаПодтверждения" id="38">
+									<DataPath>ТаблицаДокументов.ДатаПодтверждения</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТаблицаДокументовДатаПодтвержденияКонтекстноеМеню" id="39"/>
+									<ExtendedTooltip name="ТаблицаДокументовДатаПодтвержденияРасширеннаяПодсказка" id="40"/>
+								</InputField>
+								<CheckBoxField name="ТаблицаДокументовПросрочено" id="41">
+									<DataPath>ТаблицаДокументов.Просрочено</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ТаблицаДокументовПросроченоКонтекстноеМеню" id="42"/>
+									<ExtendedTooltip name="ТаблицаДокументовПросроченоРасширеннаяПодсказка" id="43"/>
+								</CheckBoxField>
+							</ChildItems>
+						</Table>
+						<InputField name="ТекстДокумента" id="44">
+							<DataPath>ТекстДокумента</DataPath>
+							<ContextMenu name="ТекстДокументаКонтекстноеМеню" id="45"/>
+							<ExtendedTooltip name="ТекстДокументаРасширеннаяПодсказка" id="46"/>
+						</InputField>
+						<Button name="Ознакомлен" id="99">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.Ознакомлен</CommandName>
+							<ExtendedTooltip name="ОзнакомленРасширеннаяПодсказка" id="100"/>
+						</Button>
+					</ChildItems>
+				</Page>
+				<Page name="Журнал" id="5">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Журнал</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Журнал</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ЖурналРасширеннаяПодсказка" id="6"/>
+					<ChildItems>
+						<InputField name="ФильтрПодразделение" id="47">
+							<DataPath>ФильтрПодразделение</DataPath>
+							<ContextMenu name="ФильтрПодразделениеКонтекстноеМеню" id="48"/>
+							<ExtendedTooltip name="ФильтрПодразделениеРасширеннаяПодсказка" id="49"/>
+						</InputField>
+						<CheckBoxField name="ТолькоПросроченные" id="50">
+							<DataPath>ТолькоПросроченные</DataPath>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="ТолькоПросроченныеКонтекстноеМеню" id="51"/>
+							<ExtendedTooltip name="ТолькоПросроченныеРасширеннаяПодсказка" id="52"/>
+						</CheckBoxField>
+						<Table name="ТаблицаЖурнала" id="53">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<DataPath>ТаблицаЖурнала</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ТаблицаЖурналаКонтекстноеМеню" id="54"/>
+							<AutoCommandBar name="ТаблицаЖурналаКоманднаяПанель" id="55"/>
+							<ExtendedTooltip name="ТаблицаЖурналаРасширеннаяПодсказка" id="56"/>
+							<SearchStringAddition name="ТаблицаЖурналаСтрокаПоиска" id="57">
+								<AdditionSource>
+									<Item>ТаблицаЖурнала</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ТаблицаЖурналаСтрокаПоискаКонтекстноеМеню" id="58"/>
+								<ExtendedTooltip name="ТаблицаЖурналаСтрокаПоискаРасширеннаяПодсказка" id="59"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ТаблицаЖурналаСостояниеПросмотра" id="60">
+								<AdditionSource>
+									<Item>ТаблицаЖурнала</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ТаблицаЖурналаСостояниеПросмотраКонтекстноеМеню" id="61"/>
+								<ExtendedTooltip name="ТаблицаЖурналаСостояниеПросмотраРасширеннаяПодсказка" id="62"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ТаблицаЖурналаУправлениеПоиском" id="63">
+								<AdditionSource>
+									<Item>ТаблицаЖурнала</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ТаблицаЖурналаУправлениеПоискомКонтекстноеМеню" id="64"/>
+								<ExtendedTooltip name="ТаблицаЖурналаУправлениеПоискомРасширеннаяПодсказка" id="65"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<InputField name="ТаблицаЖурналаСотрудник" id="66">
+									<DataPath>ТаблицаЖурнала.Сотрудник</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТаблицаЖурналаСотрудникКонтекстноеМеню" id="67"/>
+									<ExtendedTooltip name="ТаблицаЖурналаСотрудникРасширеннаяПодсказка" id="68"/>
+								</InputField>
+								<InputField name="ТаблицаЖурналаВерсия" id="69">
+									<DataPath>ТаблицаЖурнала.Версия</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТаблицаЖурналаВерсияКонтекстноеМеню" id="70"/>
+									<ExtendedTooltip name="ТаблицаЖурналаВерсияРасширеннаяПодсказка" id="71"/>
+								</InputField>
+								<InputField name="ТаблицаЖурналаПодразделение" id="72">
+									<DataPath>ТаблицаЖурнала.Подразделение</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТаблицаЖурналаПодразделениеКонтекстноеМеню" id="73"/>
+									<ExtendedTooltip name="ТаблицаЖурналаПодразделениеРасширеннаяПодсказка" id="74"/>
+								</InputField>
+								<InputField name="ТаблицаЖурналаДолжность" id="75">
+									<DataPath>ТаблицаЖурнала.Должность</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТаблицаЖурналаДолжностьКонтекстноеМеню" id="76"/>
+									<ExtendedTooltip name="ТаблицаЖурналаДолжностьРасширеннаяПодсказка" id="77"/>
+								</InputField>
+								<InputField name="ТаблицаЖурналаДокумент" id="78">
+									<DataPath>ТаблицаЖурнала.Реквизит1</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Документ</v8:content>
+										</v8:item>
+									</Title>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТаблицаЖурналаДокументКонтекстноеМеню" id="79"/>
+									<ExtendedTooltip name="ТаблицаЖурналаДокументРасширеннаяПодсказка" id="80"/>
+								</InputField>
+								<InputField name="ТаблицаЖурналаНомерВерсии" id="81">
+									<DataPath>ТаблицаЖурнала.НомерВерсии</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТаблицаЖурналаНомерВерсииКонтекстноеМеню" id="82"/>
+									<ExtendedTooltip name="ТаблицаЖурналаНомерВерсииРасширеннаяПодсказка" id="83"/>
+								</InputField>
+								<InputField name="ТаблицаЖурналаСрок" id="84">
+									<DataPath>ТаблицаЖурнала.Срок</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТаблицаЖурналаСрокКонтекстноеМеню" id="85"/>
+									<ExtendedTooltip name="ТаблицаЖурналаСрокРасширеннаяПодсказка" id="86"/>
+								</InputField>
+								<InputField name="ТаблицаЖурналаСтатус" id="87">
+									<DataPath>ТаблицаЖурнала.Статус</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТаблицаЖурналаСтатусКонтекстноеМеню" id="88"/>
+									<ExtendedTooltip name="ТаблицаЖурналаСтатусРасширеннаяПодсказка" id="89"/>
+								</InputField>
+								<InputField name="ТаблицаЖурналаДатаПодтверждения" id="90">
+									<DataPath>ТаблицаЖурнала.ДатаПодтверждения</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТаблицаЖурналаДатаПодтвержденияКонтекстноеМеню" id="91"/>
+									<ExtendedTooltip name="ТаблицаЖурналаДатаПодтвержденияРасширеннаяПодсказка" id="92"/>
+								</InputField>
+								<InputField name="ТаблицаЖурналаПодпись" id="93">
+									<DataPath>ТаблицаЖурнала.Подпись</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТаблицаЖурналаПодписьКонтекстноеМеню" id="94"/>
+									<ExtendedTooltip name="ТаблицаЖурналаПодписьРасширеннаяПодсказка" id="95"/>
+								</InputField>
+								<CheckBoxField name="ТаблицаЖурналаПросрочено" id="96">
+									<DataPath>ТаблицаЖурнала.Просрочено</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ТаблицаЖурналаПросроченоКонтекстноеМеню" id="97"/>
+									<ExtendedTooltip name="ТаблицаЖурналаПросроченоРасширеннаяПодсказка" id="98"/>
+								</CheckBoxField>
+							</ChildItems>
+						</Table>
+						<Button name="ПроверитьПодпись" id="101">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.ПроверитьПодпись</CommandName>
+							<ExtendedTooltip name="ПроверитьПодписьРасширеннаяПодсказка" id="102"/>
+						</Button>
+						<Button name="бновитьЖурнал" id="103">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.ОбновитьЖурнал</CommandName>
+							<ExtendedTooltip name="бновитьЖурналРасширеннаяПодсказка" id="104"/>
+						</Button>
+						<Button name="ЛистОзнакомления" id="105">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.ЛистОзнакомления</CommandName>
+							<ExtendedTooltip name="ЛистОзнакомленияРасширеннаяПодсказка" id="106"/>
+						</Button>
+						<Button name="ЗагрузитьДемо" id="107">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.ЗагрузитьДемо</CommandName>
+							<ExtendedTooltip name="ЗагрузитьДемоРасширеннаяПодсказка" id="108"/>
+						</Button>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.РабочееМесто</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="ТекущийСотрудник" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Текущий сотрудник</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Сотрудники</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ТекстДокумента" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Текст документа</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ФильтрПодразделение" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Фильтр подразделение</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Подразделения</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ТолькоПросроченные" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Только просроченные</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ТаблицаДокументов" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Таблица документов</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Версия" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Версия</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.ВерсииДокументов</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Документ" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Документ</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.ДокументыОТиПБ</v8:Type>
+					</Type>
+				</Column>
+				<Column name="НомерВерсии" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Номер версии</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>3</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="Срок" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Срок</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>Date</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+				</Column>
+				<Column name="Статус" id="5">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Статус</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>40</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ДатаПодтверждения" id="6">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дата подтверждения</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>Date</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+				</Column>
+				<Column name="Просрочено" id="7">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Просрочено</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="ТаблицаЖурнала" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Таблица журнала</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Сотрудник" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сотрудник</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Сотрудники</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Версия" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Версия</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.ВерсииДокументов</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Подразделение" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Подразделение</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Подразделения</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Должность" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Должность</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Должности</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Реквизит1" id="5">
+					<Type>
+						<v8:Type>cfg:CatalogRef.ДокументыОТиПБ</v8:Type>
+					</Type>
+				</Column>
+				<Column name="НомерВерсии" id="6">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Номер версии</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>3</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="Срок" id="7">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Срок</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>Date</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+				</Column>
+				<Column name="Статус" id="8">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Статус</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>40</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ДатаПодтверждения" id="9">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дата подтверждения</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>DateTime</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+				</Column>
+				<Column name="Подпись" id="10">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Подпись</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>200</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Просрочено" id="11">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Просрочено</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="Объект1" id="8">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.РабочееМесто</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="Ознакомлен" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Ознакомлен</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Ознакомлен</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Ознакомлен</Action>
+		</Command>
+		<Command name="ОбновитьЖурнал" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить журнал</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить журнал</v8:content>
+				</v8:item>
+			</ToolTip>
+		</Command>
+		<Command name="ПроверитьПодпись" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Проверить подпись</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Проверить подпись</v8:content>
+				</v8:item>
+			</ToolTip>
+		</Command>
+		<Command name="ЛистОзнакомления" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Лист ознакомления</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Лист ознакомления</v8:content>
+				</v8:item>
+			</ToolTip>
+		</Command>
+		<Command name="ЗагрузитьДемо" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Загрузить демо</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Загрузить демо</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗагрузитьДемо</Action>
+		</Command>
+	</Commands>
+</Form>
